@@ -1,0 +1,65 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Sophia Snipes": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17632/72k5vcwk7n.1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001262",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001262",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "4/24 Extended Wake EEG and Pupillometry",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "4.72 GB (217 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "EEG and pupillometry recordings from 18 young healthy adults kept awake for an extended period and recorded at 12 timepoints. The data were collected in Switzerland in 2020 to replicate Finelli et al. (2000) and to investigate what explains changes in theta power with time awake. This BIDS conversion contains preprocessed 123-channel EEG from the fixation condition, sampled at 250 Hz.",
+  "methods_description": "Participants performed a fixation task, an auditory oddball task, and a standing eyes-closed task at 12 timepoints during extended wakefulness. This BIDS deposit contains only the preprocessed 123-channel EEG from the fixation condition in EDF format, sampled at 250 Hz. Pupillometry, EEG burst detections, and averaged metadata are not included here; they are available only in the upstream Mendeley Data release.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "pupillometry"
+    },
+    {
+      "term": "Sleep Deprivation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012892"
+    },
+    {
+      "term": "theta power"
+    },
+    {
+      "term": "extended wakefulness"
+    }
+  ],
+  "source_hash": "9a263d899832573494ffdcbc16f0d76b12849f586e55691b8db92512149ced15"
+}
