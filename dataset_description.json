@@ -1,0 +1,20 @@
+{
+  "Name": "4/24 Extended Wake EEG and Pupillometry",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Sophia Snipes"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.17632/72k5vcwk7n.1",
+      "URL": "https://data.mendeley.com/datasets/72k5vcwk7n/1"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://data.mendeley.com/datasets/72k5vcwk7n/1"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
