@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "4/24 Extended Wake EEG and Pupillometry",
-  "description": "High-density EEG (123 channels) and pupillometry recordings from 18 young healthy adults, collected in Switzerland in 2020 across 12 timepoints during extended wakefulness. The dataset was designed to replicate earlier findings on theta power changes with time awake and to examine how EEG reflects changes in neuronal connectivity. It includes preprocessed fixation-task EEG recordings packaged in BIDS format.",
-  "methods_description": "Participants performed three tasks (fixation, auditory oddball, and standing with eyes closed) at 12 timepoints during extended wake. Preprocessed 123-channel EEG from the fixation condition was converted to BIDS EDF files at 250 Hz. Pupillometry and burst detection data accompany the original release.",
+  "description": "High-density EEG (123 channels) and pupillometry recorded from 18 healthy young adults across 12 timepoints during extended wakefulness. The dataset was collected to replicate earlier work on theta power changes with time awake and to examine how EEG reflects changes in neuronal connectivity. Participants performed a fixation task, an auditory oddball task, and a standing eyes-closed task. This BIDS deposit includes the preprocessed fixation EEG recordings.",
+  "methods_description": "Participants were recruited in Switzerland and recorded in 2020 at 12 timepoints during extended wake, performing a fixation task, an auditory oddball task, and standing with eyes closed. EEG was recorded with 123 channels and sampled at 250 Hz, with pupillometry recorded alongside. The deposited EEG data are preprocessed.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,10 +24,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D012892"
     },
     {
-      "term": "extended wakefulness"
+      "term": "theta power"
     },
     {
-      "term": "theta power"
+      "term": "extended wakefulness"
     },
     {
       "term": "neuronal connectivity"
@@ -71,5 +71,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "c66e0c2bb4dcbf30945dbe5336f8dfc38c61f7377a27c7ac898213feac89e40a"
+  "source_hash": "24715ef154bb758bb83ed6bfdb08329c9a60bcac9ed02ca7eaeb0490fbc3da2b"
 }
