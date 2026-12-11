@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "4/24 Extended Wake EEG and Pupillometry",
-  "description": "High-density EEG (123 channels) and pupillometry data from 18 healthy young adults recorded across 12 timepoints during an extended wake protocol in Switzerland. Participants performed a fixation task, an auditory oddball task, and a standing eyes-closed task. The dataset was collected to replicate earlier findings on theta power changes with time awake and to investigate how EEG reflects changes in neuronal connectivity with sleep deprivation. This BIDS release contains preprocessed fixation EEG recordings in EDF format.",
-  "methods_description": "Eighteen young healthy adults were recorded at 12 timepoints during extended wakefulness while performing a fixation task, an auditory oddball task, and standing with eyes closed. The fixation EEG was preprocessed (123 channels, 250 Hz) and pupillometry was recorded during the fixation and oddball tasks.",
+  "description": "EEG and pupillometry recordings from 18 healthy young adults in Switzerland, collected in 2020 across 12 timepoints of extended wakefulness. The dataset was created to replicate earlier work on theta power changes with time awake and to examine what explains them. It contains preprocessed 123-channel EEG from a fixation task, and the packaged recordings are in BIDS EEG format.",
+  "methods_description": "Participants performed a fixation task, an auditory oddball task, and a standing eyes-closed condition at 12 timepoints during extended wake. EEG was recorded with 123 channels and preprocessed, and pupillometry was also collected. The EDF files are sampled at 250 Hz.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,7 +30,7 @@
       "term": "theta power"
     },
     {
-      "term": "neuronal connectivity"
+      "term": "EEG bursts"
     }
   ],
   "related_identifiers": [
@@ -71,5 +71,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "388c3263e13aca33caea3bc67ab475b58f671f8b42aa95d09cb6b8a9a37294b3"
+  "source_hash": "e4e8042ff5cbc277b898305c000cfe3974aa6808b9cb8fd25dc60d4e89c3ad53"
 }
