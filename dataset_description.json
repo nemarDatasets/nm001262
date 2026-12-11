@@ -21,5 +21,6 @@
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
   "EthicsApprovals": [
     "Approved by the Cantonal Ethics Committee Zurich (Kantonale Ethikkommission Zuerich, BASEC-Nr. 2019-01193). Data collection and interaction with participants was conducted according to Swiss law (Ordinance on Human Research with the Exception of Clinical Trials) and the principles of the Declaration of Helsinki, and participants signed informed consent before the study."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001262"
 }
