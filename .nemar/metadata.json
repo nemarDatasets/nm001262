@@ -1,9 +1,38 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "4/24 Extended Wake EEG and Pupillometry",
+  "description": "High-density EEG (123 channels) and pupillometry recordings from 18 young healthy adults, collected in Switzerland in 2020 across 12 timepoints during extended wakefulness. The dataset was designed to replicate earlier findings on theta power changes with time awake and to examine how EEG reflects changes in neuronal connectivity. It includes preprocessed fixation-task EEG recordings packaged in BIDS format.",
+  "methods_description": "Participants performed three tasks (fixation, auditory oddball, and standing with eyes closed) at 12 timepoints during extended wake. Preprocessed 123-channel EEG from the fixation condition was converted to BIDS EDF files at 250 Hz. Pupillometry and burst detection data accompany the original release.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
-    "Sophia Snipes": {}
+    "Sophia Snipes": {
+      "orcid": "0000-0002-6353-0207"
+    }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "pupillometry"
+    },
+    {
+      "term": "Sleep Deprivation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012892"
+    },
+    {
+      "term": "extended wakefulness"
+    },
+    {
+      "term": "theta power"
+    },
+    {
+      "term": "neuronal connectivity"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17632/72k5vcwk7n.1",
@@ -19,16 +48,18 @@
       "identifier": "https://nemar.org/dataset/nm001262",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1016/j.isci.2023.107138",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "4/24 Extended Wake EEG and Pupillometry",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "4.72 GB (217 files)"
   ],
@@ -40,26 +71,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "EEG and pupillometry recordings from 18 young healthy adults kept awake for an extended period and recorded at 12 timepoints. The data were collected in Switzerland in 2020 to replicate Finelli et al. (2000) and to investigate what explains changes in theta power with time awake. This BIDS conversion contains preprocessed 123-channel EEG from the fixation condition, sampled at 250 Hz.",
-  "methods_description": "Participants performed a fixation task, an auditory oddball task, and a standing eyes-closed task at 12 timepoints during extended wakefulness. This BIDS deposit contains only the preprocessed 123-channel EEG from the fixation condition in EDF format, sampled at 250 Hz. Pupillometry, EEG burst detections, and averaged metadata are not included here; they are available only in the upstream Mendeley Data release.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "pupillometry"
-    },
-    {
-      "term": "Sleep Deprivation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012892"
-    },
-    {
-      "term": "theta power"
-    },
-    {
-      "term": "extended wakefulness"
-    }
-  ],
-  "source_hash": "9a263d899832573494ffdcbc16f0d76b12849f586e55691b8db92512149ced15"
+  "source_hash": "c66e0c2bb4dcbf30945dbe5336f8dfc38c61f7377a27c7ac898213feac89e40a"
 }
