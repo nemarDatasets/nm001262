@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "4/24 Extended Wake EEG and Pupillometry",
-  "description": "High-density EEG (123 channels) and pupillometry recorded from 18 healthy young adults across 12 timepoints during extended wakefulness. The dataset was collected to replicate earlier work on theta power changes with time awake and to examine how EEG reflects changes in neuronal connectivity. Participants performed a fixation task, an auditory oddball task, and a standing eyes-closed task. This BIDS deposit includes the preprocessed fixation EEG recordings.",
-  "methods_description": "Participants were recruited in Switzerland and recorded in 2020 at 12 timepoints during extended wake, performing a fixation task, an auditory oddball task, and standing with eyes closed. EEG was recorded with 123 channels and sampled at 250 Hz, with pupillometry recorded alongside. The deposited EEG data are preprocessed.",
+  "description": "High-density EEG (123 channels) and pupillometry data from 18 healthy young adults recorded across 12 timepoints during an extended wake protocol in Switzerland. Participants performed a fixation task, an auditory oddball task, and a standing eyes-closed task. The dataset was collected to replicate earlier findings on theta power changes with time awake and to investigate how EEG reflects changes in neuronal connectivity with sleep deprivation. This BIDS release contains preprocessed fixation EEG recordings in EDF format.",
+  "methods_description": "Eighteen young healthy adults were recorded at 12 timepoints during extended wakefulness while performing a fixation task, an auditory oddball task, and standing with eyes closed. The fixation EEG was preprocessed (123 channels, 250 Hz) and pupillometry was recorded during the fixation and oddball tasks.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,10 +24,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D012892"
     },
     {
-      "term": "theta power"
+      "term": "extended wakefulness"
     },
     {
-      "term": "extended wakefulness"
+      "term": "theta power"
     },
     {
       "term": "neuronal connectivity"
@@ -71,5 +71,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "24715ef154bb758bb83ed6bfdb08329c9a60bcac9ed02ca7eaeb0490fbc3da2b"
+  "source_hash": "388c3263e13aca33caea3bc67ab475b58f671f8b42aa95d09cb6b8a9a37294b3"
 }
