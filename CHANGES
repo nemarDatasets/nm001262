@@ -1,3 +1,7 @@
+1.0.4 2026-12-11
+  - Explicitly name Cantonal Ethics Committee Zurich (BASEC-Nr. 2019-01193) in EthicsApprovals and README per PMC10391938.
+  - Bump Version to 1.0.4.
+
 1.0.3 2026-12-11
   - Replace LICENSE with pure official CC-BY-4.0 text removing copy-pasted identifier preamble.
   - Scrub remaining templated signal phrasing from README and bump Version to 1.0.3.
