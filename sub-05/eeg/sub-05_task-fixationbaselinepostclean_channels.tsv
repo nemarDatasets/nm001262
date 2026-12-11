@@ -122,4 +122,4 @@ name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	sta
 125	EEG	uV	0.0	125.0	ElectroEncephaloGram	250	good	n/a
 128	EEG	uV	0.0	125.0	ElectroEncephaloGram	250	good	n/a
 CZ	EEG	uV	0.0	125.0	ElectroEncephaloGram	250	good	n/a
-Status	TRIG	uV	0.0	125.0	Trigger	250	good	n/a
+Status	TRIG	n/a	0.0	125.0	Trigger	250	good	n/a

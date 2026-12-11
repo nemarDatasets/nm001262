@@ -10,10 +10,11 @@ This BIDS dataset contains 215 recordings (215 EDF) from 18 subject labels, 22.7
 
 ## Citation and contact
 
-Sophia Snipes. "4/24 Extended Wake EEG and Pupillometry". https://data.mendeley.com/datasets/72k5vcwk7n/1. This deposit is a signal-identical BIDS conversion of that release.
+Sophia Snipes. "4/24 Extended Wake EEG and Pupillometry". https://data.mendeley.com/datasets/72k5vcwk7n/1. This deposit packages that release into BIDS format.
 
 ## Source
-Upstream record: 4/24 Extended Wake EEG and Pupillometry, https://doi.org/10.17632/72k5vcwk7n.1 (CC-BY-4.0), retrieved 2026-12-06.
+Upstream record: 4/24 Extended Wake EEG and Pupillometry, https://doi.org/10.17632/72k5vcwk7n.1 (version 1, CC-BY-4.0)
+Associated publication: https://doi.org/10.1016/j.isci.2023.107138, retrieved 2026-12-06.
 Participant count: the upstream record's description states no participant count (its other files or its paper may); the 18 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
 
 ## What was converted
@@ -31,12 +32,12 @@ Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering 
 ## Licence and ethics status (2026-12-06)
 
 - Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- No ethics statement was found in the source record or its publication, so `EthicsApprovals` is not set for this dataset.
+- Ethics approvals recorded in dataset_description.json (from Snipes et al., iScience 2023, doi:10.1016/j.isci.2023.107138): Zurich cantonal ethics approval BASEC-Nr. 2019-01193; participants signed informed consent before the study.
 
 ## At a glance
 
-- 18 participant(s); 215 EEG recording(s); task(s): fixationbaselinepostclean, fixationbaselinepreclean, fixationmain1clean, fixationmain2clean, fixationmain3clean, fixationmain4clean, fixationmain5clean, fixationmain6clean, fixationmain7clean, fixationmain8clean, fixationmainpostclean, fixationmainpreclean; device (sidecar): n/a; sampling 250.0 Hz (conversion is signal-identical; details in Conversion above).
+- 18 participant(s); 215 EEG recording(s); task(s): fixationbaselinepostclean, fixationbaselinepreclean, fixationmain1clean, fixationmain2clean, fixationmain3clean, fixationmain4clean, fixationmain5clean, fixationmain6clean, fixationmain7clean, fixationmain8clean, fixationmainpostclean, fixationmainpreclean; device (sidecar): n/a; sampling 250.0 Hz (raw recordings packaged into BIDS; details in Conversion above).
 
 ## Ethics
 
-No ethics statement was found in the source record or its publication. `EthicsApprovals` is therefore not set in `dataset_description.json`.
+From Snipes et al. (2023, iScience, doi:10.1016/j.isci.2023.107138): Research was conducted under Zurich cantonal ethics approval BASEC-Nr. 2019-01193 in accordance with Swiss law and the Declaration of Helsinki; all participants signed informed consent before the study.
